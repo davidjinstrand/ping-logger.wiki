@@ -1,0 +1,1 @@
+Ping logger is used to log ping results over time. You can enter the IP addresses you want to ping in the config file. You then start the script and it then pings the IP addresses at 5 second intervals. It saves the result in the ping_result file.
